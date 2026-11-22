@@ -62,11 +62,10 @@ export default function PrivacyPage() {
         </li>
 
         <li>
-          <b>AI Try-On Data:</b> Photos or images you select and upload for
-          Glamgo&apos;s AI virtual try-on features, including hairstyles,
-          hair colours, beard styles, makeup, and other available appearance
-          previews. These images are used to generate the AI previews you
-          request.
+          <b>AI Try-On Data:</b> Photos or images you select for Glamgo&apos;s
+          AI virtual try-on features, including hairstyles, hair colours,
+          beard styles, makeup, and other appearance previews. These photos
+          are used to generate the AI previews you request.
         </li>
 
         <li>
@@ -127,8 +126,8 @@ export default function PrivacyPage() {
         Razorpay confirms the payment through a secure server-to-server signed
         webhook. Online (non walk-in) bookings are paid from your wallet
         balance and referral balance, if you choose. We never charge you more
-        than the amount you requested; any applicable gateway fee is borne by
-        the payer.
+        than the amount you requested; any applicable gateway fee is borne
+        by the payer.
       </p>
 
       <h2 className="mt-6 text-2xl font-black">
@@ -149,13 +148,14 @@ export default function PrivacyPage() {
         </li>
 
         <li>
-          <b>With Google Cloud AI / Gemini:</b> Photos or images selected by
-          you for AI virtual try-on features may be securely transmitted to
-          Google&apos;s AI service for processing and generating the requested
-          previews, such as hairstyles, hair colours, beard styles, and makeup.
-          Your explicit permission is requested before your selected photo is
-          sent for AI processing. If you do not agree, the photo is not sent
-          for that processing.
+          <b>Google Gemini AI:</b> Your selected photo is sent to Google
+          Gemini API (Google LLC / Google Cloud AI) to generate your requested
+          hairstyle, hair colour, beard, makeup, or virtual try-on preview.
+        </li>
+
+        <li>
+          <b>Cloudinary:</b> Your original photo and generated preview are
+          stored using Cloudinary for image storage and delivery.
         </li>
 
         <li>
@@ -167,28 +167,45 @@ export default function PrivacyPage() {
       </ul>
 
       <h2 className="mt-6 text-2xl font-black">
-        5. AI Photo Processing and Your Choices
+        5. Face Data &amp; AI Photo Processing
       </h2>
 
       <p>
-        Glamgo&apos;s AI virtual try-on feature allows you to select a photo
-        and request an AI-generated appearance preview. Before your selected
-        photo is transmitted to Google Cloud AI / Gemini for this purpose,
-        you must be shown information about the photo sharing and asked for
-        your consent.
+        Glamgo&apos;s AI virtual try-on feature allows you to select or capture
+        a facial photo to generate previews of hairstyles, hair colours,
+        beards, and makeup. Glamgo does not extract, create, or store
+        facial geometry, face landmarks, faceprints, or biometric identifiers,
+        and does not perform facial recognition.
       </p>
 
       <p className="mt-3">
-        You can choose not to use the AI feature or decline the consent
-        request. If you decline, your selected photo must not be sent to the
-        AI service for that request.
+        <b>Consent &amp; Processing:</b> Before your selected photo is sent
+        to Google Gemini API for AI image generation, you are shown an AI
+        processing disclosure and asked for consent. If you decline, your
+        photo is not sent for that request.
       </p>
 
       <p className="mt-3">
-        The AI service provider processes submitted images according to its
-        applicable privacy policy and data-processing terms. Its handling,
-        retention, and deletion practices may depend on the service and
-        configuration being used.
+        <b>AI Training:</b> Glamgo does not train AI models using your
+        uploaded photos. Google&apos;s paid Gemini API terms state that
+        submitted data is not used to train its AI models.
+      </p>
+
+      <p className="mt-3">
+        <b>Storage &amp; Retention:</b> Your original photo and generated
+        preview images are stored by Cloudinary and referenced in Glamgo&apos;s
+        database. They are retained until you delete them.
+      </p>
+
+      <p className="mt-3">
+        <b>Deletion:</b> Logged-in users can delete their AI try-on images
+        from Glamgo AI → Gallery. You can also request deletion of your AI
+        photos by emailing theglamgoapp@gmail.com.
+      </p>
+
+      <p className="mt-3">
+        <b>Sharing:</b> Photos are shared with Google for AI generation and
+        Cloudinary for storage. They are not sold or used for advertising.
       </p>
 
       <h2 className="mt-6 text-2xl font-black">
@@ -221,10 +238,9 @@ export default function PrivacyPage() {
       </p>
 
       <p className="mt-3">
-        Photos submitted for AI processing may also be subject to the
-        retention and deletion practices of the third-party AI service
-        provider, as described in its applicable terms and privacy
-        information.
+        AI try-on photos and generated previews remain stored until deleted
+        by the user or upon a valid deletion request. Logged-out users
+        can request photo deletion by email.
       </p>
 
       <h2 className="mt-6 text-2xl font-black">
@@ -233,8 +249,8 @@ export default function PrivacyPage() {
 
       <p>
         You may access or correct your profile, withdraw consent for location
-        or marketing, decline AI photo processing, and request account
-        deletion. For any request, contact{" "}
+        or marketing, decline AI photo processing, request deletion of AI
+        photos, and request account deletion. For any request, contact{" "}
         <a className="link-gold" href="mailto:theglamgoapp@gmail.com">
           theglamgoapp@gmail.com
         </a>
