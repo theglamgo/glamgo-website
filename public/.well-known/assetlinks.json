@@ -1,14 +1,13 @@
-
 [
   {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
+    "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "com.glamgo.app",
       "sha256_cert_fingerprints": [
-        "04:87:39:57:D7:7A:57:DC:1A:E1:C9:DB:D3:96:47:56:BC:8F:27:C6:4D:D2:63:9C:19:87:F6:07:06:79:36:DA"
+        "56:F8:DE:F0:1D:91:9B:C1:88:F1:72:50:7B:28:3A:90:E4:CB:5D:CB:42:95:7A:23:E8:6C:6F:59:F8:6F:94:A5",
+        "19:17:DB:CB:B1:8A:77:03:1C:E1:A1:34:49:8F:2A:9E:DF:84:05:51:41:89:80:8A:99:EF:9D:AB:60:94:94:75",
+        "A6:34:AB:6C:6A:33:4D:CE:F0:55:01:17:BF:6F:F7:E3:29:33:76:E7:CC:96:3A:19:9B:10:57:F4:34:91:CF:69"
       ]
     }
   }
