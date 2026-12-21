@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.glamgo.app",
+      "sha256_cert_fingerprints": [
+        "04:87:39:57:D7:7A:57:DC:1A:E1:C9:DB:D3:96:47:56:BC:8F:27:C6:4D:D2:63:9C:19:87:F6:07:06:79:36:DA"
+      ]
+    }
+  }
+]
