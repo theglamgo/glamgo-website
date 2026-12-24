@@ -11,18 +11,24 @@ export default function SalonLinkPage() {
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    const salonId = params.get('id');
+    const salonId = params.get('id')?.trim();
 
-    if (!salonId || !salonId.trim()) {
+    if (!salonId) {
       window.location.replace('/download/');
       return;
     }
 
-    const referrer = encodeURIComponent(`salon_id=${salonId.trim()}`);
+    const referrer = encodeURIComponent(`salon_id=${salonId}`);
 
-    window.location.replace(
-      `${PLAY_STORE_URL}&referrer=${referrer}`
-    );
+    const playStoreUrl =
+      `${PLAY_STORE_URL}&referrer=${referrer}`;
+
+    const intentUrl =
+      `intent://theglamgo.com/salon?id=${encodeURIComponent(salonId)}` +
+      `#Intent;scheme=https;package=com.glamgo.app;` +
+      `S.browser_fallback_url=${encodeURIComponent(playStoreUrl)};end`;
+
+    window.location.replace(intentUrl);
   }, []);
 
   return (
